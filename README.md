@@ -1,16 +1,67 @@
-# mockapi_flutter
+# یونی ترک (UniTrack)
 
-A new Flutter project.
+اپلیکیشن مدیریت دانشجویان با فلاتر، با پشتیبانی از زبان فارسی و انگلیسی، تم روشن و تاریک، و نمایش آمار تحصیلی به صورت نمودار.
 
-## Getting Started
+این پروژه از یک تمرین ساده لیست دانشجویان (دو فیلد نام و شهر) شروع شد و به یک اپلیکیشن کامل تبدیل شد.
 
-This project is a starting point for a Flutter application.
+**توسعه دهنده:** ابوالفضل داریوشی
+**ایمیل:** abalfazl.daryoushi37073@gmail.com
 
-A few resources to get you started if this is your first Flutter project:
+## دانلود
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+نسخه آماده اندروید (APK) از بخش [Releases](https://github.com/Daryoushi/student-list/releases/latest) قابل دانلود است. فایل را روی گوشی نصب کنید و در صورت نیاز نصب از منابع ناشناس را اجازه دهید.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## امکانات
+
+- ثبت، ویرایش و حذف دانشجو، همراه با امکان بازگردانی پس از حذف
+- اطلاعات کامل هر دانشجو: شماره دانشجویی، رشته، معدل، ترم، وضعیت تحصیلی، شهر، ایمیل، تلفن و یادداشت
+- جستجوی زنده، فیلتر بر اساس وضعیت و رشته، و پنج حالت مرتب سازی
+- صفحه پرونده دانشجو با نمایشگر معدل و کپی سریع اطلاعات تماس
+- داشبورد آمار: میانگین معدل، تعداد دانشجویان ممتاز، نمودار وضعیت تحصیلی، نمودار توزیع معدل و فهرست برترین دانشجویان
+- تغییر سریع زبان (فارسی راست به چپ و انگلیسی چپ به راست) و تم روشن یا تاریک
+- ذخیره سازی محلی؛ برنامه بدون اینترنت هم کار می کند
+- همگام سازی اختیاری با سرویس MockAPI از بخش تنظیمات
+- چیدمان واکنش گرا برای موبایل، تبلت و دسکتاپ
+
+## اجرای پروژه
+
+```bash
+flutter pub get
+flutter run
+```
+
+اجرای تست ها و بررسی کد:
+
+```bash
+flutter analyze
+flutter test
+```
+
+## ساخت فایل APK
+
+```bash
+flutter build apk --release
+```
+
+خروجی در مسیر `build/app/outputs/flutter-apk/app-release.apk` ساخته می شود.
+
+## ساختار پوشه ها
+
+```text
+lib/
+  core/        تم، ترجمه ها، ناوبری و ابزارهای مشترک
+  features/
+    students/  مدل، منبع داده، مدیریت وضعیت و صفحه های دانشجو
+    dashboard/ صفحه آمار و نمودارها
+    settings/  تنظیمات زبان، تم و همگام سازی
+    about/     صفحه تنظیمات و معرفی توسعه دهنده
+test/          تست های واحد و ویجت
+```
+
+## تغییر اطلاعات شخصی
+
+نام، ایمیل و آدرس پیش فرض سرویس در فایل `lib/core/config/developer_profile.dart` قرار دارد.
+
+## ارتباط
+
+برای پیشنهاد، همکاری یا بازخورد با من تماس بگیرید: abalfazl.daryoushi37073@gmail.com
